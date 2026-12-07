@@ -272,3 +272,4 @@ p{color:var(--body)}
 @media print{.teaching-section{background:white}
 .download-link{display:none}
 }
+.writing-grid>article:last-child:nth-child(odd){grid-column:1/-1}
