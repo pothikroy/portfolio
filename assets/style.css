@@ -273,3 +273,34 @@ p{color:var(--body)}
 .download-link{display:none}
 }
 .writing-grid>article:last-child:nth-child(odd){grid-column:1/-1}
+/* MathMinistration embeds */
+.watch{margin-top:70px;border-top:1px solid var(--ink);padding-top:26px}
+.watch-head{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:26px}
+.watch-sub{margin:50px 0 26px}
+.yt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.yt-item{margin:0}
+.yt-embed{position:relative;display:block;aspect-ratio:16/9;background:#111;overflow:hidden}
+.is-short .yt-embed{aspect-ratio:9/16}
+.yt-embed img{width:100%;height:100%;object-fit:cover;transition:transform .4s,opacity .2s}
+.yt-embed:hover img{transform:scale(1.03);opacity:.9}
+.yt-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-play{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:var(--accent);color:#fffaf4;display:grid;place-items:center;box-shadow:0 8px 24px -8px rgba(0,0,0,.5);transition:transform .2s}
+.yt-play svg{width:26px;height:26px;margin-left:3px}
+.yt-embed:hover .yt-play{transform:scale(1.08)}
+.yt-item figcaption{margin-top:14px;display:flex;flex-direction:column;gap:3px}
+.yt-title{font-family:var(--serif);font-size:19px;line-height:1.3;letter-spacing:-.02em;color:var(--ink)}
+.yt-bn{font-size:12px;color:var(--muted)}
+.yt-shorts{display:grid;grid-template-columns:repeat(2,minmax(0,240px)) minmax(0,1fr);gap:28px;align-items:end}
+.shorts-note{font-size:13px;line-height:1.9;max-width:300px;padding-bottom:50px}
+@media(max-width:800px){.yt-grid{grid-template-columns:1fr 1fr}
+.yt-grid .yt-item:first-child{grid-column:1/-1}
+.yt-shorts{grid-template-columns:1fr 1fr}
+.shorts-note{grid-column:1/-1;padding-bottom:0}
+}
+@media(max-width:600px){.yt-grid{grid-template-columns:1fr}
+.watch-head{flex-direction:column;align-items:flex-start}
+.yt-title{font-size:17px}
+.yt-shorts{gap:16px}
+}
+@media print{.watch{display:none}}
+.writing-grid .text-link{margin-top:22px;color:#f0eddf}.writing-grid .text-link:hover{color:#e7ad8f}

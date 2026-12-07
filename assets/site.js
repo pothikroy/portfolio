@@ -68,6 +68,23 @@
     });
   });
 
+
+  document.querySelectorAll('[data-yt]').forEach(link => {
+    link.removeAttribute('target');
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.yt}?autoplay=1&rel=0`;
+      frame.title = link.dataset.ytTitle;
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      link.replaceChildren(frame);
+      link.removeAttribute('href');
+      frame.focus();
+    });
+  });
+
   document.querySelectorAll('[data-year]').forEach(element => {
     element.textContent = String(new Date().getFullYear());
   });
