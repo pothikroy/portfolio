@@ -180,3 +180,95 @@ p{color:var(--body)}
 .about-feature a:focus-visible{outline-color:var(--paper)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 @media print{.site-header,.site-footer,.filter-bar,.project-open,.skip-link{display:none!important}body{background:white;color:black}.container{padding-inline:0}.section,.page-intro{padding-block:25px}.about-feature,.writing-section,.capabilities{background:white;color:black}.about-feature p,.writing-section p{color:black}.project-row,.resume-item{break-inside:avoid}.project-row[hidden]{display:grid!important}}
+
+/* Documentary, research and teaching additions */
+.section-tight{padding-top:0}
+.poster-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,5vw,80px);border-top:1px solid var(--ink);padding-top:40px}
+.poster-card{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:0 30px;align-items:end}
+.poster-frame{grid-row:1/5;background:#1d2a24;overflow:hidden}
+.poster-frame img{width:100%;height:auto;transition:transform .5s}
+.poster-card:hover .poster-frame img{transform:scale(1.025)}
+.poster-card h3{font-family:var(--serif);font-size:clamp(28px,2.8vw,42px);letter-spacing:-.045em;line-height:1.12;margin:12px 0 10px}
+.poster-card:hover h3{color:var(--accent)}
+.poster-credit{font-size:12px;color:var(--muted);line-height:1.7}
+.films{padding-bottom:40px}
+.films-heading{margin-bottom:45px}
+.films-heading h2{margin-top:18px}
+.film-feature{display:grid;grid-template-columns:minmax(220px,380px) minmax(0,1fr);gap:clamp(40px,7vw,110px);padding-block:50px;border-top:1px solid var(--ink);align-items:start}
+.film-poster img{width:100%;height:auto;box-shadow:0 18px 40px -24px rgba(20,30,25,.55)}
+.status-tag{display:inline-block;font-family:var(--mono);font-size:9px;text-transform:uppercase;letter-spacing:.09em;padding:5px 10px;border:1px solid var(--accent);color:var(--accent)}
+.film-copy h3{font-family:var(--serif);font-size:clamp(40px,4.2vw,64px);letter-spacing:-.05em;line-height:1.08;margin:22px 0 22px}
+.film-copy>p:not(.status-tag):not(.small-label){font-size:14px;line-height:1.9;max-width:600px}
+.film-copy>p+p{margin-top:16px}
+.film-copy .film-lead{font-family:var(--serif);font-size:clamp(20px,1.7vw,24px)!important;line-height:1.5!important;letter-spacing:-.02em;color:var(--ink)}
+.film-translit{margin:-12px 0 20px}
+.film-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 34px;margin:34px 0 0;padding-top:24px;border-top:1px solid var(--line);max-width:600px}
+.film-meta dt{font-family:var(--mono);font-size:9px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.film-meta dd{margin:5px 0 0;font-size:13px;line-height:1.6}
+.field-gallery{margin:0 0 30px}
+.field-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.field-grid img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.field-gallery figcaption{margin-top:14px}
+.behind-camera{padding-block:70px 90px}
+.behind-grid{display:grid;grid-template-columns:minmax(220px,420px) minmax(0,1fr);gap:clamp(40px,8vw,130px);align-items:center;border-top:1px solid var(--ink);padding-top:60px}
+.behind-grid figure{margin:0}
+.behind-grid img{width:100%;height:auto}
+.behind-copy h2{margin:20px 0 26px;font-size:clamp(38px,3.6vw,54px)}
+.behind-copy>p:not(.eyebrow){font-size:14px;line-height:1.9;max-width:560px}
+.behind-copy>p+p{margin-top:16px}
+.behind-copy .text-link{margin-top:28px}
+.work-index{padding-top:20px}
+.editorial-grid.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:50px}
+.editorial-grid.three h3{font-size:clamp(34px,3vw,44px)}
+.editorial-grid.two-by-two{gap:50px 80px}
+.editorial-grid.two-by-two h3{font-size:clamp(32px,2.8vw,42px)}
+.teaching-section{background:var(--sage);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:90px}
+.teaching-section .section-heading h2{font-size:clamp(38px,3.5vw,54px)}
+.papers{border-top:1px solid var(--ink);margin-bottom:100px}
+.paper{display:grid;grid-template-columns:minmax(180px,260px) minmax(0,1fr);gap:clamp(30px,6vw,100px);padding-block:50px;border-bottom:1px solid var(--line)}
+.paper-course{font-family:var(--mono);font-size:10px;line-height:1.8;color:var(--muted);margin-top:12px}
+.paper-body h2{font-size:clamp(28px,2.6vw,40px);letter-spacing:-.04em;line-height:1.18;max-width:820px}
+.paper-sub{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--accent);margin:14px 0 22px}
+.paper-body>p:not(.paper-sub):not(.paper-tags){font-size:14px;line-height:1.9;max-width:720px}
+.paper-body>p+p{margin-top:14px}
+.paper-tags{font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:var(--muted);margin-top:22px}
+.download-link{display:inline-flex;align-items:center;gap:22px;margin-top:26px;padding:14px 18px;background:var(--ink);color:var(--paper);font-size:12px;transition:background .2s}
+.download-link:hover{background:var(--accent)}
+.download-meta{font-family:var(--mono);font-size:9px;opacity:.7}
+.download-link .arrow-icon{width:17px;height:17px}
+.interest-list{border-top:1px solid var(--ink);display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.interest-list p{font-family:var(--serif);font-size:21px;letter-spacing:-.02em;color:var(--ink);padding-block:16px;border-bottom:1px solid var(--line)}
+.resume-item .text-link{margin-left:8px;font-size:11px}
+@media(max-width:1150px){.editorial-grid.three{gap:35px}
+.poster-card{grid-template-columns:1fr;gap:0}
+.poster-frame{grid-row:auto;margin-bottom:18px;max-width:300px}
+}
+@media(max-width:800px){.poster-pair{gap:30px}
+.film-feature,.behind-grid,.paper{grid-template-columns:1fr;gap:30px}
+.film-poster{max-width:320px}
+.behind-grid figure{max-width:380px}
+.field-grid{grid-template-columns:1fr 1fr}
+.field-grid>div:first-child{grid-column:1/-1}
+.editorial-grid.three{grid-template-columns:1fr}
+.teaching-section{padding-block:65px}
+.paper{padding-block:40px}
+}
+@media(max-width:600px){.poster-pair{grid-template-columns:1fr;padding-top:30px}
+.poster-card{grid-template-columns:150px 1fr;gap:0 20px;align-items:end}
+.poster-frame{grid-row:1/5;margin-bottom:0}
+.poster-card h3{font-size:28px}
+.film-feature{padding-block:38px}
+.film-copy h3{font-size:42px}
+.film-meta{grid-template-columns:1fr}
+.field-grid{grid-template-columns:1fr}
+.behind-camera{padding-block:45px 60px}
+.behind-grid{padding-top:40px}
+.editorial-grid.two-by-two{grid-template-columns:1fr;gap:38px}
+.interest-list{grid-template-columns:1fr}
+.interest-list p{font-size:19px}
+.paper-body h2{font-size:27px}
+.papers{margin-bottom:60px}
+}
+@media print{.teaching-section{background:white}
+.download-link{display:none}
+}

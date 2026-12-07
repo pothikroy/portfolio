@@ -11,7 +11,7 @@ for (const project of projects) {
   assert.equal(new URL(project.url).protocol,'https:');
   assert.ok(project.roles.length && project.roles.every(role=>['editing','camera','writing','direction'].includes(role)));
 }
-for (const name of ['index.html','work.html','about.html','404.html']) {
+for (const name of ['index.html','work.html','research.html','about.html','404.html']) {
   const html = await readFile(path.join(root,name),'utf8');
   assert.equal((html.match(/<h1\b/g)||[]).length,1,`${name}: exactly one h1`);
   assert.match(html,/<html lang="en">/);
@@ -39,4 +39,4 @@ for (const name of ['index.html','work.html','about.html','404.html']) {
 const work = await readFile(path.join(root,'work.html'),'utf8');
 assert.equal((work.match(/data-project /g)||[]).length,9);
 for (const project of projects) assert.ok(work.includes(project.url.replaceAll('&','&amp;')));
-console.log('PASS: 4 pages, all 9 project links, internal routes/assets/anchors, metadata, structured data, and publication content checks.');
+console.log('PASS: 5 pages, all 9 project links, internal routes/assets/anchors, metadata, structured data, and publication content checks.');

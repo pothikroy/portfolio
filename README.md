@@ -16,6 +16,8 @@ Generated HTML and assets are committed, so Pages does not need a custom build w
 - `scripts/build.mjs`: common header/footer, page copy, metadata, and page templates.
 - `assets/style.css`: shared layout, typography, responsive behavior, focus states, and print styles.
 - `assets/site.js`: mobile navigation, project filters, and progressive email-copy behavior.
+- `assets/images/work/`: documentary posters, field and conference photographs (resized to web size, metadata stripped).
+- `assets/docs/`: full-text PDFs linked from the Research page.
 - `assets/images/pothik-roy.jpg`: original portrait extracted from the CV provided by Pothik. Replace with a new portrait at the same path, or update template references.
 
 After editing templates or project data, regenerate the pages:
@@ -34,6 +36,11 @@ node scripts/preview.mjs
 Open http://127.0.0.1:4173/portfolio/ . The preview server is a development helper and is not used by GitHub Pages.
 
 ## Content
+
+Pages: Home, Work (documentaries, field and conference camera work, the nine-project index), Research (papers with PDFs, publication and reporting), About (experience, community and leadership, teaching and educational media, education).
+
+December 2026 update: added *Echoes of the Soul* and *নিরুদ্ধ স্বপ্নেরা* with posters and field photographs, three papers (TFP 501, TFP 502, TFP 416), conference documentation, NextGen Changemakers 2024, Puja Celebration Committee, panel moderation, and the MathMinistration/Manim/BCS Question Bank teaching work, drawn from the Comprehensive Profile v2.6.
+
 
 The initial copy is based on Pothik's supplied CV and portfolio content brief. It includes BSS/MSS education, D.U. TV production experience, freelance and academic editing, TFP club roles, Subtext co-design, conference reporting, and a research proposal clearly marked as in development.
 
